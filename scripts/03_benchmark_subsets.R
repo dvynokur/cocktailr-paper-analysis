@@ -1,5 +1,5 @@
 # ============================================================
-# 02_benchmark_subsets.R
+# 03_benchmark_subsets.R
 # Benchmark cocktailr runtime on increasing data subsets
 # ============================================================
 

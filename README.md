@@ -10,7 +10,7 @@ The workflow here is implemented in `cocktailr` R package repository:
 ## Contents
 
 ```text
-appendix/   Appendix S1 source file
+appendix/   Supporting Information S1 source file
 scripts/    R scripts used for setup, data loading, benchmarking and appendix rendering
 outputs/    Generated figures, tables and supplementary files
 ```
@@ -21,9 +21,9 @@ The small illustrative example uses the `vegan::dune` dataset, available in the 
 
 The Southern European vegetation dataset used for the large-scale example was derived from the European Vegetation Archive (EVA) and is subject to EVA data-use restrictions. Therefore, plot-level data are not redistributed in this repository. Access to EVA data can be requested through EVA according to its data-access policy.
 
-## Appendix S1
+## Supporting Information S1
 
-Appendix S1 can be rendered with:
+Supporting Information S1 can be rendered with:
 
 ```r
 source("scripts/generate_appendix.R")

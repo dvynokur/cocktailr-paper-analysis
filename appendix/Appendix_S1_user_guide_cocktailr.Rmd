@@ -37,13 +37,13 @@ options(width = 60)
 library(cocktailr)
 ```
 
-\noindent Supporting Information to the paper [Authors] Vegetation classification based on diagnostic species groups: an end-to-end Cocktail workflow for large databases. \textit{Journal of Vegetation Science}.
+\noindent Supporting Information S1 to the paper by Vynokurov, D. & Bruelheide, H. (2026). Vegetation classification based on diagnostic species groups: an end-to-end Cocktail workflow for large databases. \textit{Journal of Vegetation Science}, 37: e70208. [https://doi.org/10.1111/jvs.70208](https://doi.org/10.1111/jvs.70208)
 
 \bigskip
 \bigskip
 
 \begin{center}
-{\Large \textbf{Appendix S1. User guide to the \textit{cocktailr} R package}}
+{\Large \textbf{User guide to the \textit{cocktailr} R package}}
 \end{center}
 
 \bigskip
@@ -52,7 +52,7 @@ library(cocktailr)
 
 \pagebreak
 
-This appendix describes the main workflow and functions of the **`cocktailr`** package, which implements a fast and reproducible version of the Cocktail algorithm for clustering vegetation-plot data [@Bruelheide2016Cocktail].
+This user guide describes the main workflow and functions of the **`cocktailr`** package, which implements a fast and reproducible version of the Cocktail algorithm for clustering vegetation-plot data [@Bruelheide2016Cocktail].
 
 The typical workflow is:
 
@@ -101,7 +101,7 @@ library(cocktailr)
 
 `cocktailr` accepts vegetation data either as a **plots × species** table (**wide format**) or as a **long-format** table with plot, species and value columns.
 
-For brevity, the term “plots” is used throughout this appendix interchangeably with “plot records” and “relevés”.
+For brevity, the term “plots” is used throughout this user guide interchangeably with “plot records” and “relevés”.
 
 In the **wide format**, rows are plots (relevés), columns are species, and cell values are typically **cover/abundance**. In the **long format**, each row represents one plot–species record together with its associated value.
 

@@ -19,7 +19,7 @@ vm_dune <- as.matrix(dune)
 res_dune <- cocktailr::cocktail_cluster(
   vegmatrix = vm_dune,
   plot_values = "rel_cover",
-  species_cluster_phi = TRUE,
+  species_cluster_phi = TRUE
 )
 
 # 2. Select diagnostic groups
@@ -37,6 +37,7 @@ selected_table <- select_clusters(
 write_csv(selected_table, file.path(tab_dir, "dune_selected_groups.csv"))
 
 # 3. Figure 2: Cocktail species dendrogram ----------------------------------
+selected_ids <- selected_table$cluster
 cocktail_plot(
   x = res_dune,
   file = file.path(fig_dir, "fig2_dune_cocktail.pdf"),

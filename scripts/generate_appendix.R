@@ -12,7 +12,7 @@ dir.create(
 rmarkdown::render(
   input = here::here("appendix", "Appendix_S1_user_guide_cocktailr.Rmd"),
   output_format = "pdf_document",
-  output_file = "Appendix_S1_user_guide_cocktailr.pdf",
+  output_file = "S1_user_guide_cocktailr.pdf",
   output_dir = here::here("outputs", "appendix"),
   clean = TRUE
 )

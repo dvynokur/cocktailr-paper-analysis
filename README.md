@@ -1,11 +1,11 @@
-# cocktailr-paper-analysis
+# Analyses for the cocktailr paper
 
-This repository contains analysis code and supplementary-material generation scripts for the manuscript:
+This repository contains analysis code and supplementary-material generation scripts associated with:
 
-**Vegetation classification based on diagnostic species groups: an end-to-end Cocktail workflow for large databases**
+**Vynokurov, D. & Bruelheide, H. (2026).** Vegetation classification based on diagnostic species groups: an end-to-end Cocktail workflow for large databases. *Journal of Vegetation Science*, **37**, e70208. [https://doi.org/10.1111/jvs.70208](https://doi.org/10.1111/jvs.70208)
 
 The workflow here is implemented in `cocktailr` R package repository:  
-https://github.com/dvynokur/cocktailr
+[github.com/dvynokur/cocktailr](https://github.com/dvynokur/cocktailr). The analyses for the paper used `cocktailr` **v0.1.1**.
 
 ## Contents
 
